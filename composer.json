@@ -7,7 +7,7 @@
         "php": "^8.0|^8.1",
         "illuminate/contracts": "^9.34",
         "illuminate/support": "^9.34",
-        "symfony/mime": "^6.1",
+        "symfony/mime": "^6.0|^6.1",
         "tijsverkoyen/css-to-inline-styles": "^2.2"
     },
     "require-dev": {
